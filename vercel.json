@@ -2,15 +2,19 @@
   "crons": [
     {
       "path": "/api/v1/cron/voteEnd",
-      "schedule": "5,10,15,25 19,20 * * 1"
+      "schedule": "15 20 * * 1"
     },
     {
       "path": "/api/v1/cron/protocolIncentives",
-      "schedule": "*/10 * * * 4,5,6,0,1"
+      "schedule": "0 16 * * 4,5,6,0,1"
     },
     {
       "path": "/api/v1/cron/snapshot",
-      "schedule": "*/20 * * * 3,4"
+      "schedule": "0 6 * * 3,4"
+    },
+    {
+      "path": "/api/v1/cron/secretTest",
+      "schedule": "0 17 * * *"
     }
   ]
 }
